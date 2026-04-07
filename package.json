@@ -1,0 +1,21 @@
+{
+  "name": "agavsc",
+  "displayName": "AGA VSCode",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aga VSCode Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Aga VSCode Theme-color-theme.json"
+      }
+    ]
+  }
+}
